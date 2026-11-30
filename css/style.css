@@ -211,6 +211,8 @@ footer.site-footer a:hover{color:var(--coral)}
 /* misc */
 .divider{height:1px;background:var(--line);margin:40px 0}
 .small-note{font-size:.85rem;color:var(--ink-soft)}
+.contact-hint{display:block;font-size:.82rem;opacity:.75;margin-top:1px}
+p>a[href^="tel:"],p>a[href^="https://wa.me"]{white-space:nowrap}
 .center{text-align:center}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 @media (max-width:640px){.gallery{grid-template-columns:1fr 1fr}}
