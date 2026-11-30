@@ -21,6 +21,7 @@
     '/guinea-pig-grooming/':                "Hi Pets Eden, I'd like to enquire about guinea pig grooming.",
     '/tartar-removal/':                     "Hi Pets Eden, I'd like to enquire about plaque & tartar removal.",
     '/book-online1/':                       "Hi Pets Eden, I'd like to make a booking.",
+    '/grooming-packages/':                  "Hi Pets Eden, I'd like to enquire about your grooming packages.",
     '/membership/':                         "Hi Pets Eden, I'd like to enquire about membership.",
     '/courses/':                            "Hi Pets Eden, I'd like to enquire about your grooming courses.",
     '/pet-owner-courses/':                  "Hi Pets Eden, I'd like to enquire about the Pet Owner grooming courses.",
