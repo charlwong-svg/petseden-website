@@ -1,31 +1,46 @@
 {
-  "intro": "Current openings at our salon in Bedok. Applications are reviewed as they arrive; we contact shortlisted applicants by phone or WhatsApp.",
+  "intro": "Current openings. Applications are reviewed as they arrive, and shortlisted applicants are contacted by phone or WhatsApp.",
   "jobs": [
     {
       "title": "Assistant Groomer (Full-Time)",
-      "intro": "We're looking for an animal-loving assistant groomer to join our team — no experience needed, as we'll train you from the ground up!",
-      "duties_label": "What you'll do:",
+      "intro": "An entry-level, full-time position for someone who wants to train as a professional groomer. No prior grooming experience is required.",
+      "facts": [
+        { "label": "Position", "value": "Assistant Groomer" },
+        { "label": "Employment type", "value": "Full-time" },
+        { "label": "Experience", "value": "Not required; full training provided" },
+        { "label": "Training", "value": "Daily classes for the first 3 months" },
+        { "label": "Bond", "value": "2 years from completion of training" },
+        { "label": "Location", "value": "Bedok during training. Successful candidates may be posted to another location in Singapore." }
+      ],
+      "duties_label": "Responsibilities",
       "duties": [
         "Bathe, dry and brush dogs, cats and rabbits alongside our senior groomers",
-        "Prepare pets for their appointment — leashing, lifting onto the table, keeping them calm",
-        "Learn clipper work, scissoring, nail clipping and ear cleaning as you go",
-        "Keep tools, tables and the grooming room clean and sanitised between pets",
-        "Help the shop run smoothly through the day"
+        "Prepare pets for their appointment: leashing, lifting onto the table and keeping them settled",
+        "Carry out clipper work, scissoring, nail clipping and ear cleaning as training progresses",
+        "Clean and sanitise tools, tables and the grooming room between pets",
+        "Support the day-to-day running of the salon"
       ],
-      "requirements_label": "What we're looking for:",
+      "requirements_label": "Requirements",
       "requirements": [
-        "Genuine love for animals and comfort handling dogs, cats and rabbits of all sizes and temperaments",
-        "Patient and calm, especially with nervous or difficult pets",
-        "Reliable, punctual, and happy working as part of a small team",
-        "Comfortable standing for long stretches and lifting pets onto a grooming table",
-        "No grooming experience needed — a willingness to learn matters more"
+        "Comfortable handling dogs, cats and rabbits of all sizes and temperaments",
+        "Patient and calm with nervous or difficult pets",
+        "Reliable and punctual, and able to work in a small team",
+        "Able to stand for long periods and lift pets onto a grooming table",
+        "Willing to be posted to another location in Singapore after training",
+        "No grooming experience required"
       ],
-      "extra_label": "Training & bond:",
+      "extra_label": "Training and bond",
       "extra": [
-        "Full professional grooming training provided, at no cost to you",
-        "Daily classes for the first 3 months, then you join the team as a full-time groomer",
+        "Full professional grooming training is provided at no cost to the candidate",
+        "Daily classes for the first 3 months, followed by full-time work as a groomer",
         "A 2-year bond applies once training is complete, as the course is paid for on your behalf",
-        "Train in dog, cat or rabbit grooming — let us know which you'd prefer when you apply"
+        "Training is available in dog, cat or rabbit grooming; state your preference on the application form"
+      ],
+      "process_label": "Hiring process",
+      "process": [
+        "Applications are reviewed as they arrive; shortlisted applicants are contacted by phone or WhatsApp",
+        "First interview: with us at our Bedok salon",
+        "Second interview, if the first is successful: at the branch you would be posted to"
       ]
     }
   ],

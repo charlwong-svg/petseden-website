@@ -32,6 +32,9 @@ document.addEventListener('DOMContentLoaded', function () {
           if (job.extra && job.extra.length) {
             html += '<h5>' + esc(job.extra_label) + '</h5>' + listHtml(job.extra);
           }
+          if (job.process && job.process.length) {
+            html += '<h5>' + esc(job.process_label) + '</h5>' + listHtml(job.process);
+          }
           html += '</div>';
           return html;
         }).join('');
