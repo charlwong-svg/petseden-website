@@ -3,20 +3,22 @@
   "jobs": [
     {
       "title": "Assistant Groomer (Full-Time)",
-      "intro": "An entry-level, full-time position for someone who wants to train as a professional groomer. No prior grooming experience is required.",
+      "intro": "A paid route into professional grooming. Your course fees are covered in full, you are paid throughout training, and you start as a full-time groomer on a full salary once you qualify. No prior experience is required.",
       "facts": [
         { "label": "Position", "value": "Assistant Groomer" },
         { "label": "Employment type", "value": "Full-time" },
         { "label": "Experience", "value": "Not required; full training provided" },
+        { "label": "Course fees", "value": "Covered in full. Nothing for you to pay." },
+        { "label": "Pay", "value": "An allowance while you train, then a full salary once you qualify" },
         { "label": "Training", "value": "Daily classes for the first 3 months" },
         { "label": "Bond", "value": "2 years from completion of training" },
         { "label": "Location", "value": "Bedok during training. Successful candidates may be posted to another location in Singapore." }
       ],
       "duties_label": "Responsibilities",
       "duties": [
-        "Bathe, dry and brush dogs, cats and rabbits alongside our senior groomers",
+        "Bathe, dry and brush dogs, cats and rabbits",
         "Prepare pets for their appointment: leashing, lifting onto the table and keeping them settled",
-        "Carry out clipper work, scissoring, nail clipping and ear cleaning as training progresses",
+        "Take on clipper work, scissoring, nail clipping and ear cleaning as your training progresses",
         "Clean and sanitise tools, tables and the grooming room between pets",
         "Support the day-to-day running of the salon"
       ],
@@ -29,12 +31,15 @@
         "Willing to be posted to another location in Singapore after training",
         "No grooming experience required"
       ],
-      "extra_label": "Training and bond",
+      "extra_label": "Training, pay and bond",
       "extra": [
-        "Full professional grooming training is provided at no cost to the candidate",
-        "Daily classes for the first 3 months, followed by full-time work as a groomer",
+        "Your professional grooming course is paid for in full. There are no fees for you to pay, and no deposit.",
+        "You are paid an allowance while you attend class, so you earn from the start rather than paying to study",
+        "Daily classes for the first 3 months, then you start as a full-time groomer on a full salary",
+        "You qualify with a professional grooming certificate and a trade you can work in for life",
         "A 2-year bond applies once training is complete, as the course is paid for on your behalf",
-        "Training is available in dog, cat or rabbit grooming; state your preference on the application form"
+        "Train in dog, cat or rabbit grooming; state your preference on the application form",
+        "Exact pay and bond terms are confirmed before training begins"
       ],
       "process_label": "Hiring process",
       "process": [
