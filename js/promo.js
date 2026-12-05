@@ -85,6 +85,12 @@ document.addEventListener('DOMContentLoaded', function () {
         if (titleEl) titleEl.textContent = p.amount + ' ' + p.note;
         if (subEl) {
           subEl.innerHTML = p.ctaHtml + ' &nbsp; ' + p.validPrefix + ' ' + dateLabel + '. ' + p.termsNote;
+          // On the tartar page, Book Online opens the form with tartar picked.
+          if (/^\/tartar-removal\/?$/.test(window.location.pathname)) {
+            subEl.querySelectorAll('a[href="/book-online1/"]').forEach(function (a) {
+              a.setAttribute('href', '/book-online1/?service=tartar');
+            });
+          }
         }
       });
 
